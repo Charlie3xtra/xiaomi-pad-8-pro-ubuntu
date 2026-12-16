@@ -1,0 +1,22 @@
+--- a/arch/arm64/boot/dts/qcom/sm8750-xiaomi-piano.dts
++++ b/arch/arm64/boot/dts/qcom/sm8750-xiaomi-piano.dts
+@@ -2131,3 +2131,19 @@
+ 		#interrupt-cells = <2>;
+ 	};
+ };
++
++&{/sound} {
++	model = "Piano-DP-Test";
++	dp-dai-link {
++		link-name = "DisplayPort Playback";
++		cpu {
++			sound-dai = <&q6apmbedai DISPLAY_PORT_RX_0>;
++		};
++		platform {
++			sound-dai = <&q6apm>;
++		};
++		codec {
++			sound-dai = <&mdss_dp0>;
++		};
++	};
++};

@@ -6,6 +6,10 @@
 !/docs/
 !/docs/dual-boot.md
 !/docs/benchmarks.md
+!/docs/displayport.md
+!/patches/
+!/patches/piano-dp-audio.patch
+!/patches/piano-dp-kernel.patch
 !/tools/
 !/tools/piano_mic.py
 !/tools/keyboard-light.sh

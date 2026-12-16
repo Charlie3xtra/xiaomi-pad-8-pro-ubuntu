@@ -1,0 +1,42 @@
+--- a/device/audio/Xiaomi-Pad-8-Pro.m4
++++ b/device/audio/Xiaomi-Pad-8-Pro.m4
+@@ -58,3 +58,15 @@
+ 
+ STREAM_DEVICE_CAPTURE_MIXER(FRONTEND_DAI_MULTIMEDIA3, ``VA_CODEC_DMA_TX_0'')
+ STREAM_DEVICE_CAPTURE_ROUTE(FRONTEND_DAI_MULTIMEDIA3, ``MultiMedia3 Mixer'', ``VA_CODEC_DMA_TX_0, device110.logger1'')
++
++dnl Playback MultiMedia2
++STREAM_SG_PCM_ADD(piano/subgraph-stream-playback.m4, FRONTEND_DAI_MULTIMEDIA2,
++	`S16_LE', 48000, 48000, 2, 2,
++	0x00004002, 0x00004002, 0x00006010, `110000')
++dnl Display port0 Playback
++DEVICE_SG_ADD(audioreach/subgraph-device-display-port-playback.m4, `DISPLAY_PORT_RX_0', DISPLAY_PORT_RX_0,
++	`S16_LE', 48000, 48000, 2, 2,
++	0, 0, 0, DATA_FORMAT_FIXED_POINT,
++	0x00004010, 0x00004010, 0x000060B0, `DISPLAY_PORT_RX_0')
++STREAM_DEVICE_PLAYBACK_MIXER(DISPLAY_PORT_RX_0, ``DISPLAY_PORT_RX_0'', ``MultiMedia2'')
++STREAM_DEVICE_PLAYBACK_ROUTE(DISPLAY_PORT_RX_0, ``DISPLAY_PORT_RX_0 Audio Mixer'', ``MultiMedia2, stream1.logger1'')
+--- a/device/audio/ucm2/Qualcomm/sm8750/Xiaomi-Pad-8-Pro/HiFi.conf
++++ b/device/audio/ucm2/Qualcomm/sm8750/Xiaomi-Pad-8-Pro/HiFi.conf
+@@ -16,6 +16,7 @@
+ 	# open without them, and PipeWire opens every PCM while it probes the
+ 	# verb, before any device is enabled (debian-piano).
+ 	EnableSequence [
++		cset "name='DISPLAY_PORT_RX_0 Audio Mixer MultiMedia2' 1"
+ 		cset "name='SECONDARY_TDM_RX_0 Audio Mixer MultiMedia1' 1"
+ 		cset "name='MultiMedia3 Mixer VA_CODEC_DMA_TX_0' 1"
+ 	]
+@@ -91,3 +92,13 @@
+ 		CaptureChannels 2
+ 	}
+ }
++
++SectionDevice."HDMI" {
++	Comment "DisplayPort 0"
++	Value {
++		PlaybackPriority 100
++		PlaybackPCM "hw:${CardId},1"
++		PlaybackChannels 2
++		JackControl "DP0 Jack"
++	}
++}
