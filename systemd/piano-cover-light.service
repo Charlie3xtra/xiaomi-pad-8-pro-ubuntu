@@ -1,0 +1,12 @@
+[Unit]
+Description=Restore Xiaomi Pad 8 Pro cover light when brightness is zero
+After=piano-keyboard-auth.service display-manager.service systemd-backlight@leds:nanosic::kbd_backlight.service
+
+[Service]
+Type=oneshot
+ExecStartPre=/usr/bin/sleep 8
+ExecStart=/usr/local/sbin/piano-cover-light --restore
+TimeoutStartSec=40
+
+[Install]
+WantedBy=graphical.target

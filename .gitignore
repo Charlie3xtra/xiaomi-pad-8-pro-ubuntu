@@ -1,0 +1,20 @@
+# Default deny. Add new public sources to this list deliberately.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+!/docs/dual-boot.md
+!/docs/benchmarks.md
+!/tools/
+!/tools/piano_mic.py
+!/tools/keyboard-light.sh
+!/tools/mic-level.py
+!/systemd/
+!/systemd/piano-cover-light.service
+!/tests/
+!/tests/test_mic.py
+!/data/
+!/data/gpu-telemetry.csv
+!/data/cpu-samples.csv
+!/tools/summary.py

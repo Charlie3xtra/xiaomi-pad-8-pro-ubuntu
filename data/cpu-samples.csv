@@ -1,0 +1,57 @@
+Device,Geekbench,SingleCore,MultiCore,Source
+Xiaomi Pad 8 Pro Ubuntu 26.04 Linux Preview,6.7.1,2963,9416,https://browser.geekbench.com/v6/cpu/19375078
+Xiaomi Pad 8 Pro Ubuntu 26.04 Linux Preview,6.7.1,2954,9612,https://browser.geekbench.com/v6/cpu/19371379
+Xiaomi Pad 8 Pro Ubuntu 26.04 Linux Preview,6.7.1,2948,9409,https://browser.geekbench.com/v6/cpu/19361904
+Xiaomi Pad 8 Pro Ubuntu 26.04 Linux Preview,6.7.1,2956,9632,https://browser.geekbench.com/v6/cpu/19371538
+Xiaomi Pad 8 Pro Ubuntu 26.04 Linux Preview,6.7.1,2978,9727,https://browser.geekbench.com/v6/cpu/19371173
+Xiaomi Pad 8 Pro Ubuntu 26.04 Linux Preview,6.7.1,2976,9645,https://browser.geekbench.com/v6/cpu/19371465
+Xiaomi Pad 8 Pro Ubuntu 26.04 Linux Preview,6.7.1,2885,9296,https://browser.geekbench.com/v6/cpu/19375050
+Xiaomi Pad 8 Pro Ubuntu 26.04 Linux Preview,6.7.1,2973,9733,https://browser.geekbench.com/v6/cpu/19371279
+Xiaomi Pad 8 Pro Android 17,6.7.1,3121,9591,https://browser.geekbench.com/v6/cpu/19598182
+Xiaomi Pad 8 Pro Android 17,6.7.1,3120,9763,https://browser.geekbench.com/v6/cpu/19594600
+Xiaomi Pad 8 Pro Android 17,6.7.1,2905,8942,https://browser.geekbench.com/v6/cpu/19282478
+Xiaomi Pad 8 Pro Android 17,6.7.1,2891,8946,https://browser.geekbench.com/v6/cpu/19573468
+Xiaomi Pad 8 Pro Android 17,6.7.1,2987,9297,https://browser.geekbench.com/v6/cpu/19146062
+Xiaomi Pad 8 Pro Android 17,6.7.1,2965,9301,https://browser.geekbench.com/v6/cpu/19133925
+Xiaomi Pad 8 Pro Android 17,6.7.1,3108,9810,https://browser.geekbench.com/v6/cpu/19575204
+Xiaomi Pad 8 Pro Android 17,6.7.1,2955,9345,https://browser.geekbench.com/v6/cpu/19585850
+Xiaomi Pad 8 Pro Android 17,6.7.1,2945,9262,https://browser.geekbench.com/v6/cpu/19136506
+Xiaomi Pad 8 Pro Android 17,6.7.1,2956,9028,https://browser.geekbench.com/v6/cpu/19295191
+Xiaomi Pad 8 Pro Android 17,6.7.1,1433,5952,https://browser.geekbench.com/v6/cpu/19484717
+Xiaomi Pad 8 Pro Android 17,6.7.1,2771,8545,https://browser.geekbench.com/v6/cpu/19143479
+MacBook Air M1,6.7.1,2411,8899,https://browser.geekbench.com/v6/cpu/19459623
+MacBook Air M1,6.7.1,2373,8408,https://browser.geekbench.com/v6/cpu/19594810
+MacBook Air M1,6.7.1,2403,8719,https://browser.geekbench.com/v6/cpu/19573637
+MacBook Air M1,6.7.1,2395,8497,https://browser.geekbench.com/v6/cpu/19158599
+MacBook Air M1,6.7.1,2313,8032,https://browser.geekbench.com/v6/cpu/19552874
+MacBook Air M1,6.7.1,1461,4746,https://browser.geekbench.com/v6/cpu/18785415
+MacBook Air M1,6.7.1,2336,8354,https://browser.geekbench.com/v6/cpu/19597038
+MacBook Air M1,6.7.1,2363,8353,https://browser.geekbench.com/v6/cpu/19588579
+MacBook Air M1,6.7.1,2412,8814,https://browser.geekbench.com/v6/cpu/18105889
+MacBook Air M1,6.7.1,2413,8853,https://browser.geekbench.com/v6/cpu/18835005
+MacBook Air M1,6.7.1,2368,8639,https://browser.geekbench.com/v6/cpu/19593428
+MacBook Air M1,6.7.1,2365,8033,https://browser.geekbench.com/v6/cpu/19590308
+MacBook Air M2,6.7.1,2651,9881,https://browser.geekbench.com/v6/cpu/19585235
+MacBook Air M2,6.7.1,2633,10215,https://browser.geekbench.com/v6/cpu/19118089
+MacBook Air M2,6.7.1,2626,9886,https://browser.geekbench.com/v6/cpu/19531174
+MacBook Air M2,6.7.1,2624,10132,https://browser.geekbench.com/v6/cpu/19443086
+MacBook Air M2,6.7.1,2649,10335,https://browser.geekbench.com/v6/cpu/19292720
+MacBook Air M2,6.7.1,2621,10211,https://browser.geekbench.com/v6/cpu/18766286
+MacBook Air M2,6.7.1,1687,3290,https://browser.geekbench.com/v6/cpu/19586166
+MacBook Air M2,6.7.1,2607,9472,https://browser.geekbench.com/v6/cpu/18714179
+MacBook Air M2,6.7.1,2676,9840,https://browser.geekbench.com/v6/cpu/19542469
+MacBook Air M2,6.7.1,1492,7110,https://browser.geekbench.com/v6/cpu/19551745
+MacBook Air M2,6.7.1,2646,10236,https://browser.geekbench.com/v6/cpu/18624112
+MacBook Air M2,6.7.1,2644,10237,https://browser.geekbench.com/v6/cpu/18830317
+MacBook Air M3,6.7.1,2843,8851,https://browser.geekbench.com/v6/cpu/18416992
+MacBook Air M3,6.7.1,1643,4143,https://browser.geekbench.com/v6/cpu/19403160
+MacBook Air M3,6.7.1,2512,1443,https://browser.geekbench.com/v6/cpu/19521228
+MacBook Air M3,6.7.1,3153,12063,https://browser.geekbench.com/v6/cpu/19416469
+MacBook Air M3,6.7.1,3151,12136,https://browser.geekbench.com/v6/cpu/19416448
+MacBook Air M3,6.7.1,3061,12124,https://browser.geekbench.com/v6/cpu/19443920
+MacBook Air M3,6.7.1,3137,11870,https://browser.geekbench.com/v6/cpu/19416480
+MacBook Air M3,6.7.1,3032,11997,https://browser.geekbench.com/v6/cpu/19125134
+MacBook Air M3,6.7.1,3013,11679,https://browser.geekbench.com/v6/cpu/19421605
+MacBook Air M3,6.7.1,3001,11588,https://browser.geekbench.com/v6/cpu/19135822
+MacBook Air M3,6.7.1,3008,11577,https://browser.geekbench.com/v6/cpu/18400099
+MacBook Air M3,6.7.1,3040,12106,https://browser.geekbench.com/v6/cpu/19134412
